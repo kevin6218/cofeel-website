@@ -43,27 +43,6 @@
     "phone": "02-2248-9938"
   },
   {
-    "slug": "lehua",
-    "name": "CoFeeL 凱飛樂華門市",
-    "address": "新北市永和區保福路一段26-1號",
-    "region": "新北市",
-    "locality": "永和區",
-    "street": "保福路一段26-1號",
-    "hours": "週二至週日 17:00–21:00；週一公休",
-    "days": [
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday",
-      "Sunday"
-    ],
-    "opens": "17:00",
-    "closes": "21:00",
-    "public": true,
-    "phone": "02-2248-9938"
-  },
-  {
     "slug": "taipei",
     "name": "台北聯營店",
     "address": "台北市興安街88號",
