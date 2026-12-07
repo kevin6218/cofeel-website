@@ -1,4 +1,6 @@
 import json
+import json as _json_alt, os as _os_alt
+IMAGE_ALTS = _json_alt.load(open(_os_alt.path.join(_os_alt.path.dirname(__file__), "image-alts.json"), encoding="utf-8")) if _os_alt.path.exists(_os_alt.path.join(_os_alt.path.dirname(__file__), "image-alts.json")) else {}
 import csv
 import os
 import html
@@ -109,7 +111,7 @@ h1{{font-family:'Noto Serif TC',serif;font-size:1.6rem;font-weight:700;color:var
 </nav>
 <div class="wrap">
   <div class="product-grid">
-    <div class="product-img"><img src="{image}" alt="{title}" loading="lazy"></div>
+    <div class="product-img"><img src="{image}" alt="{image_alt}" loading="lazy"></div>
     <div>
       <div class="product-cat">{category}{origin_suffix}</div>
       <h1>{title}</h1>
@@ -227,6 +229,7 @@ def main():
             description=esc(description),
             canonical=esc(canonical),
             image=esc(p.get("image", "")),
+            image_alt=esc(IMAGE_ALTS.get(str(p.get("id")), p["name"])),
             jsonld=jsonld,
             category=esc(p.get("category", "")),
             origin_suffix=origin_suffix,
