@@ -11,6 +11,7 @@
 ## 部署
 - GitHub `kevin6218/cofeel-website` → push 到 `main` 就會自動部署到 Vercel（約 1 分鐘）。
 - 網址不帶副檔名（cleanUrls），檔案在硬碟上仍是 `.html`。
+- 資料夾型頁面（`xxx/index.html`，如課程頁）網址一律寫 `/xxx/`（結尾有斜線）；不帶斜線會轉址、Google 不收錄。內部連結、sitemap、llms.txt 都照這個寫。
 - 不要用 GitHub 網頁編輯器改檔，會吃掉換行。
 
 ## 資料來源（改這裡，不要直接改產出的頁面）
@@ -24,7 +25,7 @@
 - 樂華店 2026/12/1 已結束營業，不能再出現在任何頁面。
 
 ## 文章發布
-- 流程見 `發布文章SOP.txt`：產出 `blog/xxx.html` → 更新首頁知識專欄與 `blog/index.html` → 更新 `sitemap.xml` → push。
+- 照 Skill `.claude/skills/publish-article/SKILL.md` 從頭做到上線（`發布文章SOP.txt` 是舊版手動流程，不用叫 Kevin 跑）。
 - 健康、醫療相關的說法要有來源，不要誇大療效。
 - 發布日期要寫真實日期，不要為了看起來新而改舊文章日期。
 
